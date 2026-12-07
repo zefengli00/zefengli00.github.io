@@ -25,6 +25,8 @@
                 <p>
 		I am a PhD student in Computer Science at <a href="https://www.cs.ubc.ca/">the University of British Columbia</a>, advised by <a href="https://imaginarynumber.net/research/">Prof. Evan Shelhamer</a>.
         Previously, I received my Master's degree at <a href="https://www.ntu.edu.sg/computing">Nanyang Technological University</a>, where I worked with <a href="https://personal.ntu.edu.sg/tianwei.zhang/">Prof. Tianwei Zhang</a> and <a href="https://siqiangluo.com/">Prof. Siqiang Luo</a>.
+        <br>
+        I am currently a Machine Learning Research Intern at RBC Borealis through the Mitacs Accelerate program.
                 </p>
                 <p style="text-align:center">
                   <a href="mailto:zefengli@cs.ubc.ca">Email</a> &nbsp;/&nbsp;
@@ -41,13 +43,71 @@
               <td style="padding:16px;width:100%;vertical-align:middle">
                 <h2>Research</h2>
                 <p>
-                  I am interested in computer vision and machine learning. My current research focuses on test-time adaptation.
+                  I am interested in computer vision and machine learning, with a current focus on efficient and adaptive computation for multimodal models, streaming video understanding, and memory-efficient reasoning.
+                  I also work on robust and privacy-preserving test-time adaptation.
                 </p>
+                <small style="font-size:12px;color:#666;">
+                  * Equal contribution, † Equal advising.
+                </small>
               </td>
             </tr>
           </tbody></table>
           <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
+
+    <tr>
+        <td style="padding:16px;width:20%;vertical-align:middle">
+            <img src="images/polyprune.png" width="160">
+        </td>
+        <td style="padding:8px;width:80%;vertical-align:middle">
+            <a>
+                <span class="papertitle">PolyPrune: Utility-Guided Multi-Layer Distillation for Visual Token Pruning</span>
+            </a>
+            <br>
+            <strong>Zefeng Li</strong>, Leonid Sigal, Hossein Sharifi<sup>†</sup>, Lorne Schell<sup>†</sup>, Evan Shelhamer
+            <br>
+            <em>Under review</em>, 2026
+            <br>
+            <p>We propose PolyPrune, a utility-guided distillation framework that learns input-adaptive visual token selection from complementary attention distributions. We use downstream task loss to guide the construction of supervision targets for each training sample then train lightweight transformers through multi-loss distillation to predict input-adaptive token importance scores. </p>
+        </td>
+    </tr>
+
+    <tr>
+        <td style="padding:16px;width:20%;vertical-align:middle">
+            <img src="images/dp-tta.png" width="160">
+        </td>
+        <td style="padding:8px;width:80%;vertical-align:middle">
+            <a href="https://icml.cc/virtual/2026/poster/65513">
+                <span class="papertitle">Private and Stable Test-Time Adaptation with Differential Privacy</span>
+            </a>
+            <br>
+            <strong>Zefeng Li<sup>*</sup></strong>,Qiaoyue Tang<sup>*</sup>,Mathias Lecuyer<sup>†</sup>,Evan Shelhamer<sup>†</sup>
+            <br>
+            <em>ICML</em>, 2026
+            <br>
+            <a href="https://arxiv.org/pdf/2606.01908">paper</a> /
+            <a href="https://github.com/van-hammerheads/private-stable-tta">code</a>
+            <p>We cast multiple TTA methods into differential privacy forms that apply per-sample gradient clipping and Gaussian noise for all updates. Our DP-TTA methods provide adequate privacy at small cost to accuracy, and in the low-privacy regime the clipping mechanism of DP can even improve the accuracy and stability of adaptation in the continual setting. </p>
+        </td>
+    </tr>
+
+    <tr>
+        <td style="padding:16px;width:20%;vertical-align:middle">
+            <img src="images/open-set.png" width="160">
+        </td>
+        <td style="padding:8px;width:80%;vertical-align:middle">
+            <a href="https://arxiv.org/pdf/2606.01973">
+                <span class="papertitle">A Closer Look at In-Distribution vs. Out-of-Distribution Accuracy for Open-Set Test-time Adaptation</span>
+            </a>
+            <br>
+            <strong>Zefeng Li</strong>, Evan Shelhamer
+            <br>
+            <em>TMLR</em>, 2026
+            <br>
+            <a href="https://arxiv.org/pdf/2606.01973">paper</a>
+            <p>We benchmark robust and open-set TTA methods on the standard corruption benchmarks of CIFAR-10-C and ImageNet-C. We evaluate the accuracy and confidence of TTA methods for InD vs. OOD recognition with multiple metrics. To explore the trade-off between InD recognition and OOD rejection, we propose a new baseline that replaces softmax/multi-class output with sigmoid/multi-label output. </p>
+        </td>
+    </tr>
 
     <tr>
         <td style="padding:16px;width:20%;vertical-align:middle">
@@ -58,7 +118,7 @@
                 <span class="papertitle">Sometimes Simpler is Better: A Comprehensive Analysis of State-of-the-Art Provenance-Based Intrusion Detection Systems</span>
             </a>
             <br>
-            Tristan Bilot,Baoxiang Jiang,<strong>Zefeng Li</strong>,Nour El Madhoun, Khaldoun Al Agha,Anis Zouaoui,Thomas Pasquier
+            Tristan Bilot, Baoxiang Jiang, <strong>Zefeng Li</strong>, Nour El Madhoun, Khaldoun Al Agha, Anis Zouaoui, Thomas Pasquier
             <br>
             <em>USENIX Security Symposium</em>, 2025
             <br>
@@ -77,12 +137,12 @@
                 <span class="papertitle">MASTERKEY: Automated jailbreaking of large language model chatbots</span>
             </a>
             <br>
-            Gelei Deng,Yi Liu,Yuekang Li,Kailong Wang,Ying Zhang,<strong>Zefeng Li</strong>,Haoyu Wang, Tianwei Zhang,Yang Liu
+            Gelei Deng, Yi Liu, Yuekang Li, Kailong Wang, Ying Zhang, <strong>Zefeng Li</strong>, Haoyu Wang, Tianwei Zhang, Yang Liu
             <br>
             <em>NDSS</em>, 2024
             <br>
             <a href="https://www.ndss-symposium.org/wp-content/uploads/2024-188-paper.pdf">paper</a> /
-            <a href="https://github.com/LLMSecurity/MasterKey">code</a>/
+            <a href="https://github.com/LLMSecurity/MasterKey">code</a> /
             <a href="https://www.ndss-symposium.org/wp-content/uploads/2024-188-slides.pdf">slides</a>
             <p>We present a novel method based on time-based characteristics to dissect LLM chatbot defenses. This technique, inspired by time-based SQL injection, uncovers the workings of these defenses and demonstrates a proof-of-concept attack on several LLM chatbots.</p>
         </td>
